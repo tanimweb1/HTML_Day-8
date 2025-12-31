@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weekly Routine Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Weekly Routine Planner</h1>
+
+<div class="table-wrapper">
+<table>
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th><input placeholder="EEE" class="subject"></th>
+      <th><input placeholder="Math" class="subject"></th>
+      <th><input placeholder="English" class="subject"></th>
+      <th><input placeholder="Programming" class="subject"></th>
+      <th><input placeholder="Work" class="subject"></th>
+    </tr>
+  </thead>
+
+  <tbody id="tableBody"></tbody>
+</table>
+</div>
+
+<div class="buttons">
+  <button onclick="saveData()">Save</button>
+  <button onclick="resetData()" class="reset">Reset Week</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
